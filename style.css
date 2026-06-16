@@ -1,0 +1,129 @@
+*{ margin:0; 
+    padding:0;
+     box-sizing:border-box;
+      font-family:Arial,sans-serif;
+     }
+body{
+     background:#f3f3f3;
+     }
+.hero{
+  height:100vh;
+  background: linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1600");
+  background-size:cover;
+  background-position:center;
+  color:white;
+}
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:30px 80px;
+}
+.logo{ font-size:32px; font-weight:bold; }
+nav ul{ display:flex; gap:30px; list-style:none; }
+.hero-content{ padding:140px 80px; }
+.hero-content h1{ font-size:70px; max-width:700px; }
+.hero-content p{ font-size:28px; margin:20px 0; }
+.hero-content a{
+  display:inline-block;
+  padding:15px 35px;
+  background:white;
+  color:#0d2840;
+  text-decoration:none;
+  border-radius:40px;
+  font-weight:bold;
+}
+.services{
+  width:85%;
+  margin:-80px auto 0;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  background:white;
+  box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+.card{ padding:40px; text-align:center; }
+.card i{ font-size:40px; color:#26b8c7; margin-bottom:15px; }
+
+/* WHY CHOOSE US */
+.why{
+  background:#071d2d;
+  padding:100px 50px;
+  color:white;
+  text-align:center;
+}
+.why h2{ font-size:50px; margin-bottom:50px; }
+.features{
+  display:flex;
+  justify-content:center;
+  gap:80px;
+}
+.features > div { max-width: 260px; }
+.features i{ font-size:40px; margin-bottom:15px; color:#40c6d1; }
+.features h4{ font-size:20px; margin-bottom:12px; }
+.features p{ font-size:15px; line-height:1.7; color:#a8c8d8; }
+
+/* Stats row */
+.why-stats{
+  display:flex;
+  justify-content:center;
+  gap:60px;
+  margin-top:70px;
+  padding-top:50px;
+  border-top:1px solid rgba(255,255,255,0.1);
+}
+.stat{ text-align:center; }
+.stat-number{
+  display:block;
+  font-size:48px;
+  font-weight:bold;
+  color:#40c6d1;
+  line-height:1;
+}
+.stat-label{
+  display:block;
+  font-size:14px;
+  color:#a8c8d8;
+  margin-top:8px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+/* ABOUT */
+.about{ padding:80px; background:white; }
+.about h2{ font-size:50px; margin-bottom:20px; color:#0d2840; }
+.about p{ font-size:18px; line-height:1.8; color:#666; margin-bottom:16px; }
+
+/* About highlight cards */
+.about-highlights{
+  display:flex;
+  flex-direction:column;
+  gap:28px;
+  margin-top:40px;
+}
+.highlight{
+  display:flex;
+  align-items:flex-start;
+  gap:24px;
+  background:#f8fbfc;
+  border-left:4px solid #26b8c7;
+  padding:24px 28px;
+  border-radius:4px;
+}
+.highlight > i{
+  font-size:30px;
+  color:#26b8c7;
+  margin-top:4px;
+  flex-shrink:0;
+}
+.highlight h4{
+  font-size:18px;
+  color:#0d2840;
+  margin-bottom:8px;
+}
+.highlight p{
+  font-size:16px;
+  line-height:1.7;
+  color:#666;
+  margin-bottom:0;
+}
